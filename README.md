@@ -171,4 +171,4 @@ This project is licensed under the MIT License.
 If you found this project useful, please consider giving it a **⭐ Star** on GitHub. It motivates further development and helps others discover the project.
 
 ---
-**Developed with ❤️ using Python, TensorFlow, and Deep Learning**
+**Developed with Saniya Mir ❤️ using Python, TensorFlow, and Deep Learning**
